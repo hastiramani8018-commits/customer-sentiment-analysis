@@ -156,24 +156,13 @@ st.info(
 )
 
 # ---------------- REVIEW INPUT ----------------
+
 st.subheader("📝 Enter Customer Review")
 
-examples = {
-    "Choose an example": "",
-    "Positive Review": "This product is amazing. I really love it!",
-    "Negative Review": "This product is very bad. I hate it."
-}
-
-selected = st.selectbox(
-    "Try a sample review:",
-    list(examples.keys())
-)
-
 review = st.text_area(
-    "Write your review here:",
-    value=examples[selected],
-    height=130,
-    placeholder="Type your customer review..."
+    "Write your customer review here:",
+    height=150,
+    placeholder="Enter your product or service experience here..."
 )
 
 # ---------------- ANALYZE BUTTON ----------------
