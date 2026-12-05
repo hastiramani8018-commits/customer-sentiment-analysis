@@ -90,7 +90,7 @@ div[data-testid="stSelectbox"] label {
 # ---------------- LOAD MODEL ----------------
 @st.cache_resource
 def load_model():
-    return joblib.load("model/sentiment_model.pkl")
+    return joblib.load("sentiment_model.pkl")
 
 try:
     model = load_model()
