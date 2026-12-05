@@ -1,0 +1,13 @@
+Review,Sentiment
+"This product is amazing",Positive
+"Very bad product",Negative
+"Product is okay",Neutral
+"I love this service",Positive
+"Worst experience ever",Negative
+"Delivery was average",Neutral
+"Excellent quality",Positive
+"Not worth the money",Negative
+"Product is fine",Neutral
+"Absolutely wonderful experience",Positive
+"Very poor customer service",Negative
+"Nothing special about it",Neutral
