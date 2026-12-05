@@ -84,6 +84,17 @@ div[data-testid="stSelectbox"] label {
     opacity: 1 !important;
 }
 
+
+textarea {
+    color: black !important;
+    -webkit-text-fill-color: black !important;
+    background-color: white !important;
+}
+
+textarea::placeholder {
+    color: gray !important;
+}
+
 </style>
 """, unsafe_allow_html=True)
 
